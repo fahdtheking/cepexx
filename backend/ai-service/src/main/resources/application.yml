@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/b2b_platform
+    username: dev
+    password: devpass
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+application:
+  ai:
+    ollama:
+      url: http://localhost:11434
+      model: llama3.1
+    chroma:
+      url: http://localhost:8000
+  security:
+    jwt:
+      secret-key: 404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970
+      expiration: 86400000
+
+server:
+  port: 8084
